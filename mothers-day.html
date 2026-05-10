@@ -1,0 +1,1707 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>妈妈，母亲节快乐 💕</title>
+<meta property="og:title" content="妈妈，母亲节快乐">
+<meta property="og:description" content="一份来自子恒的母亲节礼物">
+<meta property="og:type" content="website">
+<style>
+/* ============================================
+   SECTION A: CSS Custom Properties
+   ============================================ */
+:root {
+  --color-bg-primary: #fef9f3;
+  --color-bg-card: #ffffff;
+  --color-bg-rose: #fef2f4;
+  --color-accent-rose: #e8a5b0;
+  --color-accent-rose-deep: #c46b7a;
+  --color-accent-gold: #d4a76a;
+  --color-accent-gold-light: #e8d5b0;
+  --color-text-primary: #4a3728;
+  --color-text-secondary: #8b7355;
+  --color-text-light: #b8a088;
+  --color-heart: #e8a5b0;
+  --color-shadow: rgba(74, 55, 40, 0.08);
+  --font-primary: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-decorative: Georgia, "Times New Roman", "Songti SC", "SimSun", serif;
+  --ease-enter: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-float: ease-in-out;
+}
+
+/* ============================================
+   SECTION B: CSS Reset
+   ============================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: var(--font-primary);
+  color: var(--color-text-primary);
+  background: var(--color-bg-primary);
+  line-height: 1.8;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+img { max-width: 100%; display: block; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+/* ============================================
+   SECTION C: Base Typography
+   ============================================ */
+h1, h2, h3 { line-height: 1.3; font-weight: 700; }
+a { color: var(--color-accent-rose-deep); text-decoration: none; }
+
+/* ============================================
+   SECTION D: Utility Classes
+   ============================================ */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+.container { width: 92%; max-width: 640px; margin: 0 auto; }
+.section { position: relative; padding: 80px 0; overflow: hidden; }
+.section__title {
+  text-align: center;
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  color: var(--color-text-primary);
+  margin-bottom: 12px;
+  font-weight: 700;
+  position: relative;
+}
+.section__title::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 3px;
+  margin: 10px auto 0;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--color-accent-rose), var(--color-accent-gold), var(--color-accent-rose));
+}
+.section__subtitle {
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 48px;
+}
+.section--rose { background: var(--color-bg-rose); }
+.section--rose::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(232,165,176,0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+  pointer-events: none;
+  z-index: 0;
+}
+.section--rose > * { position: relative; z-index: 1; }
+
+/* Section dividers */
+.section-divider {
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+.section-divider svg { width: 100%; height: 100%; }
+.section-divider--flip { transform: rotate(180deg); top: auto; bottom: -2px; }
+
+/* Decorative scatter cutes */
+.deco-scatter {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.5;
+  font-size: 1.1rem;
+}
+.deco-scatter--1  { top: 12%; left: 6%; animation: scatterFloat 5s ease-in-out infinite; }
+.deco-scatter--2  { top: 30%; right: 5%; animation: scatterFloat 6s ease-in-out 1s infinite; }
+.deco-scatter--3  { bottom: 20%; left: 8%; animation: scatterFloat 5.5s ease-in-out 2s infinite; }
+.deco-scatter--4  { bottom: 10%; right: 10%; animation: scatterFloat 6.5s ease-in-out 0.5s infinite; }
+
+@keyframes scatterFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(8deg); }
+}
+
+/* ============================================
+   SECTION E: Hero Section
+   ============================================ */
+.hero {
+  position: relative;
+  min-height: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(180deg, #fef9f3 0%, #fce4ec 40%, #f5d5e0 100%);
+  overflow: hidden;
+  padding: 40px 20px;
+}
+.hero__content { position: relative; z-index: 2; }
+.hero__title {
+  font-size: clamp(2rem, 7vw, 3.8rem);
+  font-weight: 800;
+  color: var(--color-accent-rose-deep);
+  letter-spacing: 0.06em;
+  text-shadow: 0 2px 8px rgba(196, 107, 122, 0.15);
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s var(--ease-enter) forwards;
+}
+.hero__title-line2 { display: block; animation-delay: 0.25s; }
+.hero__subtitle {
+  font-size: 1.05rem;
+  color: var(--color-text-secondary);
+  margin-top: 16px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s var(--ease-enter) 0.5s forwards;
+}
+
+/* Hero decorative elements */
+.petal-container { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.petal {
+  position: absolute;
+  top: -40px;
+  width: 16px;
+  height: 22px;
+  border-radius: 50% 0 50% 50%;
+  opacity: 0;
+  animation: petalFall linear infinite;
+}
+.petal--1  { left: 5%;  background: #f4c2c2; width: 14px; height: 20px; animation-duration: 9s; animation-delay: 0s; }
+.petal--2  { left: 12%; background: #e8a5b0; width: 18px; height: 24px; animation-duration: 11s; animation-delay: 1.2s; }
+.petal--3  { left: 22%; background: #f0b8c8; width: 13px; height: 19px; animation-duration: 10s; animation-delay: 2.5s; }
+.petal--4  { left: 30%; background: #d4909e; width: 17px; height: 23px; animation-duration: 12s; animation-delay: 0.6s; }
+.petal--5  { left: 40%; background: #f4c2c2; width: 15px; height: 21px; animation-duration: 8s; animation-delay: 3s; }
+.petal--6  { left: 50%; background: #e8a5b0; width: 16px; height: 22px; animation-duration: 13s; animation-delay: 1.8s; }
+.petal--7  { left: 58%; background: #f0b8c8; width: 14px; height: 20px; animation-duration: 9.5s; animation-delay: 0.3s; }
+.petal--8  { left: 65%; background: #d4909e; width: 18px; height: 25px; animation-duration: 10.5s; animation-delay: 2s; }
+.petal--9  { left: 72%; background: #f4c2c2; width: 15px; height: 21px; animation-duration: 11.5s; animation-delay: 4s; }
+.petal--10 { left: 80%; background: #e8a5b0; width: 13px; height: 19px; animation-duration: 8.5s; animation-delay: 1s; }
+.petal--11 { left: 88%; background: #f0b8c8; width: 17px; height: 23px; animation-duration: 10s; animation-delay: 3.2s; }
+.petal--12 { left: 95%; background: #d4909e; width: 14px; height: 20px; animation-duration: 9s; animation-delay: 2.1s; }
+.petal--13 { left: 18%; background: #f4c2c2; width: 16px; height: 22px; animation-duration: 12.5s; animation-delay: 0.8s; }
+.petal--14 { left: 45%; background: #e8a5b0; width: 15px; height: 21px; animation-duration: 8.8s; animation-delay: 3.5s; }
+.petal--15 { left: 75%; background: #f0b8c8; width: 17px; height: 24px; animation-duration: 11s; animation-delay: 1.5s; }
+
+.floating-hearts { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.floating-heart {
+  position: absolute;
+  bottom: -30px;
+  opacity: 0;
+  animation: heartFloat var(--ease-float) infinite;
+}
+.floating-heart::before,
+.floating-heart::after {
+  content: '';
+  position: absolute;
+  background: var(--color-heart);
+  border-radius: 50%;
+}
+.floating-heart::before { width: 100%; height: 100%; top: -50%; left: 0; }
+.floating-heart::after  { width: 100%; height: 100%; top: 0; left: -50%; }
+.floating-heart {
+  width: 20px;
+  height: 20px;
+  background: var(--color-heart);
+  transform: rotate(45deg);
+}
+.floating-heart--1  { left: 10%;  width: 16px; height: 16px; animation-duration: 8s; animation-delay: 0s; }
+.floating-heart--2  { left: 25%;  width: 22px; height: 22px; animation-duration: 9s; animation-delay: 2s; }
+.floating-heart--3  { left: 40%;  width: 14px; height: 14px; animation-duration: 7s; animation-delay: 1s; }
+.floating-heart--4  { left: 55%;  width: 18px; height: 18px; animation-duration: 10s; animation-delay: 3s; }
+.floating-heart--5  { left: 70%;  width: 20px; height: 20px; animation-duration: 8.5s; animation-delay: 0.5s; }
+.floating-heart--6  { left: 85%;  width: 15px; height: 15px; animation-duration: 9.5s; animation-delay: 2.5s; }
+.floating-heart--7  { left: 15%;  width: 19px; height: 19px; animation-duration: 7.5s; animation-delay: 4s; }
+.floating-heart--8  { left: 48%;  width: 17px; height: 17px; animation-duration: 8.8s; animation-delay: 1.8s; }
+.floating-heart--9  { left: 62%;  width: 22px; height: 22px; animation-duration: 9.2s; animation-delay: 3.2s; }
+.floating-heart--10 { left: 78%;  width: 16px; height: 16px; animation-duration: 8s; animation-delay: 0.8s; }
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-text-light);
+  font-size: 0.78rem;
+}
+.scroll-indicator__arrow {
+  width: 24px;
+  height: 24px;
+  border-right: 2px solid var(--color-accent-rose);
+  border-bottom: 2px solid var(--color-accent-rose);
+  transform: rotate(45deg);
+  animation: bounce 2s ease-in-out infinite;
+}
+
+/* ============================================
+   SECTION F: Love Letter Section
+   ============================================ */
+.letter-wrapper { display: flex; justify-content: center; }
+.letter-card {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  background: #fffdf8;
+  border-radius: 8px;
+  box-shadow:
+    0 2px 16px var(--color-shadow),
+    0 8px 32px rgba(74, 55, 40, 0.06);
+  padding: 48px 36px 40px;
+  /* Ruled lines */
+  background-image: repeating-linear-gradient(
+    180deg,
+    transparent,
+    transparent 31px,
+    rgba(180, 160, 140, 0.15) 31px,
+    rgba(180, 160, 140, 0.15) 32px
+  );
+  background-position: 0 20px;
+}
+/* Folded corner */
+.letter-card::after {
+  content: '';
+  position: absolute;
+  top: 0; right: 0;
+  width: 0; height: 0;
+  border-style: solid;
+  border-width: 0 40px 40px 0;
+  border-color: transparent #f5ede0 transparent transparent;
+}
+.letter-seal {
+  position: absolute;
+  top: -18px;
+  right: 28px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-accent-rose-deep), var(--color-accent-rose));
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-decorative);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  box-shadow: 0 3px 12px rgba(196, 107, 122, 0.25);
+  z-index: 1;
+}
+.letter-dear {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 20px;
+}
+.letter-body {
+  font-size: clamp(0.95rem, 2.2vw, 1.08rem);
+  color: var(--color-text-primary);
+  line-height: 2;
+  min-height: 160px;
+  white-space: pre-wrap;
+}
+.letter-body .cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  background: var(--color-accent-rose-deep);
+  vertical-align: text-bottom;
+  margin-left: 2px;
+}
+.letter-body .cursor.blink { animation: blink 0.8s step-end infinite; }
+.letter-signature {
+  margin-top: 28px;
+  text-align: right;
+  font-family: var(--font-decorative);
+  font-size: 1.05rem;
+  color: var(--color-accent-rose-deep);
+  opacity: 0;
+  transition: opacity 0.6s;
+}
+.letter-signature.visible { opacity: 1; }
+
+/* ============================================
+   SECTION G: Photo Gallery Section
+   ============================================ */
+.gallery {
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  padding: 20px 0 32px;
+  margin: 0 -4%;
+  padding-left: 4%;
+  padding-right: 4%;
+  scrollbar-width: none;
+}
+.gallery::-webkit-scrollbar { display: none; }
+.polaroid {
+  flex: 0 0 80%;
+  max-width: 300px;
+  scroll-snap-align: center;
+  cursor: pointer;
+  transition: transform 0.3s;
+  -webkit-tap-highlight-color: transparent;
+}
+.polaroid:active { transform: scale(0.97); }
+.polaroid:nth-child(1) { transform: rotate(-2deg); }
+.polaroid:nth-child(2) { transform: rotate(1.5deg); }
+.polaroid:nth-child(3) { transform: rotate(-1deg); }
+.polaroid:nth-child(4) { transform: rotate(2.5deg); }
+.polaroid:nth-child(5) { transform: rotate(-2.5deg); }
+.polaroid:nth-child(6) { transform: rotate(1deg); }
+.polaroid:active { transform: scale(0.97) !important; }
+.polaroid__frame {
+  background: #fff;
+  padding: 10px 10px 40px;
+  box-shadow:
+    0 1px 4px rgba(0,0,0,0.06),
+    0 6px 20px rgba(0,0,0,0.08),
+    0 10px 36px rgba(0,0,0,0.04);
+  border-radius: 3px;
+  position: relative;
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+.polaroid:hover .polaroid__frame {
+  box-shadow:
+    0 2px 8px rgba(0,0,0,0.08),
+    0 12px 32px rgba(0,0,0,0.12),
+    0 16px 48px rgba(0,0,0,0.06);
+}
+.polaroid__frame img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 1px;
+}
+.polaroid__placeholder {
+  width: 100%;
+  aspect-ratio: 4/3;
+  background: linear-gradient(135deg, #fce4ec, #f8bbd0, #fce4ec);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed var(--color-accent-rose);
+  border-radius: 2px;
+  gap: 8px;
+}
+.polaroid__placeholder-icon { font-size: 2rem; opacity: 0.6; }
+.polaroid__placeholder-text {
+  font-size: 0.82rem;
+  color: var(--color-accent-rose-deep);
+  opacity: 0.7;
+}
+.polaroid__caption {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  text-align: center;
+  margin-top: 8px;
+  padding: 0 4px;
+}
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(30, 20, 15, 0.92);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+.lightbox.open { opacity: 1; pointer-events: auto; }
+.lightbox__img {
+  max-width: 92vw;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: 4px;
+  box-shadow: 0 4px 40px rgba(0,0,0,0.4);
+  transform: scale(0.9);
+  transition: transform 0.3s var(--ease-enter);
+}
+.lightbox.open .lightbox__img { transform: scale(1); }
+.lightbox__close {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  z-index: 1001;
+}
+.lightbox__close:hover, .lightbox__close:active { background: rgba(255,255,255,0.3); }
+.lightbox__nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1001;
+  transition: background 0.2s;
+}
+.lightbox__nav:hover, .lightbox__nav:active { background: rgba(255,255,255,0.3); }
+.lightbox__nav--prev { left: 12px; }
+.lightbox__nav--next { right: 12px; }
+
+/* ============================================
+   SECTION H: Video Section
+   ============================================ */
+.video-container {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+}
+/* 3:4 aspect ratio for video */
+.video-container {
+  max-width: 360px;
+}
+.video-container::before {
+  content: '';
+  display: block;
+  padding-top: 133.33%;
+}
+.video-container > :first-child {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+}
+.video-placeholder {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #2c1810, #4a2820, #2c1810);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  cursor: pointer;
+  overflow: hidden;
+}
+.video-placeholder__play {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: pulseSoft 2.2s ease-in-out infinite;
+}
+.video-placeholder__triangle {
+  display: block;
+  width: 0; height: 0;
+  border-style: solid;
+  border-width: 14px 0 14px 24px;
+  border-color: transparent transparent transparent #fff;
+  margin-left: 5px;
+}
+.video-placeholder__hint {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.9rem;
+}
+.video-sparkles { position: absolute; inset: 0; pointer-events: none; }
+.video-sparkle {
+  position: absolute;
+  width: 4px; height: 4px;
+  border-radius: 50%;
+  background: var(--color-accent-gold);
+  opacity: 0;
+  animation: sparkleFloat 3s ease-in-out infinite;
+}
+.video-sparkle--1 { top: 15%; left: 10%; animation-delay: 0s; }
+.video-sparkle--2 { top: 20%; right: 12%; animation-delay: 0.8s; }
+.video-sparkle--3 { bottom: 25%; left: 8%; animation-delay: 1.6s; }
+.video-sparkle--4 { bottom: 20%; right: 10%; animation-delay: 2.2s; }
+.video-sparkle--5 { top: 40%; left: 5%; animation-delay: 0.4s; }
+.video-sparkle--6 { top: 35%; right: 6%; animation-delay: 1.2s; }
+
+/* ============================================
+   SECTION I: Flip Cards Section
+   ============================================ */
+.cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  perspective: 1200px;
+}
+.flip-card {
+  width: calc(50% - 8px);
+  max-width: 200px;
+  aspect-ratio: 3/4;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.flip-card__inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.6s var(--ease-enter);
+}
+.flip-card.flipped .flip-card__inner { transform: rotateY(180deg); }
+.flip-card__front,
+.flip-card__back {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  text-align: center;
+}
+.flip-card__front {
+  background: #fffdf8;
+  border: 1.5px solid var(--color-accent-gold-light);
+  box-shadow: 0 2px 12px var(--color-shadow);
+  transition: box-shadow 0.3s;
+}
+.flip-card:hover .flip-card__front {
+  box-shadow: 0 4px 24px rgba(196, 107, 122, 0.15);
+}
+.flip-card__back {
+  background: linear-gradient(135deg, #fef2f4, #fce4ec);
+  transform: rotateY(180deg);
+  box-shadow: 0 2px 12px var(--color-shadow);
+}
+.flip-card__icon {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.flip-card__number {
+  font-family: var(--font-decorative);
+  font-size: 1.8rem;
+  color: var(--color-accent-rose);
+  font-weight: 700;
+}
+.flip-card__reason {
+  font-size: 0.95rem;
+  color: var(--color-text-primary);
+  font-weight: 600;
+  margin-top: 4px;
+}
+.flip-card__detail {
+  font-size: 0.82rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* ============================================
+   SECTION J: Timeline Section
+   ============================================ */
+.timeline {
+  position: relative;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 24px;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(180deg,
+    var(--color-accent-gold) 0%,
+    var(--color-accent-gold-light) var(--timeline-progress, 0%),
+    transparent var(--timeline-progress, 0%)
+  );
+  transition: --timeline-progress 0.3s;
+}
+.timeline-entry {
+  position: relative;
+  padding-left: 52px;
+  margin-bottom: 40px;
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: opacity 0.6s var(--ease-enter), transform 0.6s var(--ease-enter);
+}
+.timeline-entry.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+.timeline-entry:last-child { margin-bottom: 0; }
+.timeline-entry__dot {
+  position: absolute;
+  left: 17px;
+  top: 6px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--color-accent-gold);
+  transform: scale(0);
+  transition: transform 0.4s var(--ease-enter) 0.2s;
+  z-index: 1;
+}
+.timeline-entry.visible .timeline-entry__dot { transform: scale(1); }
+.timeline-entry__dot::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 2px solid var(--color-accent-gold);
+  opacity: 0;
+  animation: dotPulseRing 1.8s ease-out 0.6s forwards;
+}
+.timeline-entry.visible .timeline-entry__dot::after { opacity: 1; }
+.timeline-entry__year {
+  font-family: var(--font-decorative);
+  font-size: 1rem;
+  color: var(--color-accent-gold);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.timeline-entry__text {
+  font-size: 0.92rem;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  background: #fffdf8;
+  padding: 14px 16px;
+  border-radius: 10px;
+  box-shadow: 0 1px 8px var(--color-shadow);
+  border-left: 3px solid var(--color-accent-rose);
+}
+
+/* ============================================
+   SECTION K: Closing Section
+   ============================================ */
+.closing {
+  background: linear-gradient(180deg, #fce4ec 0%, #fef2f4 50%, #fef9f3 100%);
+  text-align: center;
+  padding: 90px 20px 60px;
+  position: relative;
+  overflow: hidden;
+}
+.closing::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(232,165,176,0.08) 30px, transparent 30px),
+    radial-gradient(circle at 75% 60%, rgba(212,167,106,0.06) 50px, transparent 50px),
+    radial-gradient(circle at 40% 80%, rgba(232,165,176,0.1) 20px, transparent 20px);
+  pointer-events: none;
+}
+.closing__title {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-weight: 800;
+  color: var(--color-accent-rose-deep);
+  text-shadow: 0 2px 16px rgba(196, 107, 122, 0.2);
+  margin-bottom: 32px;
+}
+.closing__heart {
+  position: relative;
+  display: inline-block;
+  width: 80px;
+  height: 80px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.2s;
+}
+.closing__heart:active { transform: scale(1.1); }
+.closing__heart-core {
+  position: absolute;
+  inset: 0;
+  background: var(--color-heart);
+  transform: rotate(45deg);
+  border-radius: 4px;
+}
+.closing__heart-core::before,
+.closing__heart-core::after {
+  content: '';
+  position: absolute;
+  background: var(--color-heart);
+  border-radius: 50%;
+}
+.closing__heart-core::before { width: 100%; height: 100%; top: -50%; left: 0; }
+.closing__heart-core::after  { width: 100%; height: 100%; top: 0; left: -50%; }
+.closing__heart-hint {
+  font-size: 0.82rem;
+  color: var(--color-text-light);
+  margin-top: 14px;
+}
+.closing__footer {
+  margin-top: 48px;
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  line-height: 2;
+}
+
+/* ============================================
+   SECTION L: Animation Keyframes
+   ============================================ */
+@keyframes fadeInUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes petalFall {
+  0%   { transform: translateY(0) rotate(0deg) translateX(0); opacity: 0; }
+  8%   { opacity: 0.85; }
+  80%  { opacity: 0.7; }
+  100% { transform: translateY(105vh) rotate(720deg) translateX(60px); opacity: 0; }
+}
+@keyframes heartFloat {
+  0%   { transform: translateY(0) rotate(45deg) scale(0.6); opacity: 0; }
+  15%  { opacity: 0.7; }
+  70%  { opacity: 0.5; }
+  100% { transform: translateY(-105vh) rotate(45deg) scale(0.3); opacity: 0; }
+}
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: rotate(45deg) translateY(0); }
+  40% { transform: rotate(45deg) translateY(8px); }
+  60% { transform: rotate(45deg) translateY(4px); }
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+@keyframes pulseSoft {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255,255,255,0.25); }
+  50% { transform: scale(1.04); box-shadow: 0 0 0 12px rgba(255,255,255,0); }
+}
+@keyframes sparkleFloat {
+  0%, 100% { opacity: 0; transform: translateY(0) scale(0.5); }
+  30% { opacity: 0.8; transform: translateY(-10px) scale(1); }
+  60% { opacity: 0.3; transform: translateY(-20px) scale(0.6); }
+}
+@keyframes dotPulseRing {
+  0% { transform: scale(1); opacity: 0.8; }
+  100% { transform: scale(3); opacity: 0; }
+}
+@keyframes heartBurstOut {
+  0%   { transform: translate(0, 0) scale(0.3); opacity: 0.9; }
+  100% { transform: translate(var(--bx), var(--by)) scale(0.8); opacity: 0; }
+}
+
+/* ============================================
+   SECTION M: Ambient Particles
+   ============================================ */
+.ambient-particles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+.ambient-particle {
+  position: absolute;
+  bottom: -20px;
+  border-radius: 50%;
+  background: var(--color-accent-rose);
+  opacity: 0;
+  animation: ambientRise linear infinite;
+}
+.ambient-particle--1  { left: 8%;  width: 6px; height: 6px; animation-duration: 22s; animation-delay: 0s; }
+.ambient-particle--2  { left: 18%; width: 4px; height: 4px; animation-duration: 28s; animation-delay: 4s; }
+.ambient-particle--3  { left: 28%; width: 7px; height: 7px; animation-duration: 24s; animation-delay: 8s; }
+.ambient-particle--4  { left: 38%; width: 5px; height: 5px; animation-duration: 30s; animation-delay: 12s; }
+.ambient-particle--5  { left: 48%; width: 6px; height: 6px; animation-duration: 26s; animation-delay: 16s; }
+.ambient-particle--6  { left: 58%; width: 4px; height: 4px; animation-duration: 32s; animation-delay: 2s; }
+.ambient-particle--7  { left: 68%; width: 7px; height: 7px; animation-duration: 23s; animation-delay: 6s; }
+.ambient-particle--8  { left: 78%; width: 5px; height: 5px; animation-duration: 29s; animation-delay: 10s; }
+.ambient-particle--9  { left: 88%; width: 6px; height: 6px; animation-duration: 25s; animation-delay: 14s; }
+.ambient-particle--10 { left: 95%; width: 4px; height: 4px; animation-duration: 27s; animation-delay: 18s; }
+@keyframes ambientRise {
+  0%   { transform: translateY(0) translateX(0); opacity: 0; }
+  10%  { opacity: 0.18; }
+  80%  { opacity: 0.1; }
+  100% { transform: translateY(-100vh) translateX(40px); opacity: 0; }
+}
+
+/* ============================================
+   SECTION N: Music Toggle Button
+   ============================================ */
+.music-toggle {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.1);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.music-toggle:active { transform: scale(0.92); }
+.music-toggle.playing { box-shadow: 0 2px 20px rgba(196, 107, 122, 0.2); }
+
+/* ============================================
+   SECTION O: Responsive Media Queries (768px+)
+   ============================================ */
+@media (min-width: 768px) {
+  .section { padding: 100px 0; }
+  .container { max-width: 780px; }
+
+  /* Gallery -> grid */
+  .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+    overflow-x: visible;
+    scroll-snap-type: none;
+    padding: 20px 0 32px;
+    margin: 0;
+  }
+  .polaroid {
+    flex: 0 0 auto;
+    width: 240px;
+    max-width: none;
+    scroll-snap-align: none;
+  }
+
+  /* Flip cards -> 4 columns */
+  .cards-grid { gap: 20px; }
+  .flip-card { width: calc(25% - 15px); max-width: 180px; }
+
+  /* Timeline -> alternating */
+  .timeline::before { left: 50%; transform: translateX(-50%); }
+  .timeline-entry { width: 50%; padding-left: 0; margin-bottom: 48px; }
+  .timeline-entry:nth-child(odd) {
+    margin-left: 0;
+    padding-right: 48px;
+    text-align: right;
+    transform: translateX(-30px);
+  }
+  .timeline-entry:nth-child(even) {
+    margin-left: 50%;
+    padding-left: 48px;
+    text-align: left;
+    transform: translateX(30px);
+  }
+  .timeline-entry.visible { transform: translateX(0); }
+  .timeline-entry__dot {
+    left: auto;
+  }
+  .timeline-entry:nth-child(odd) .timeline-entry__dot  { right: -9px; }
+  .timeline-entry:nth-child(even) .timeline-entry__dot { left: -7px; }
+
+  /* Lightbox nav larger */
+  .lightbox__nav--prev { left: 24px; }
+  .lightbox__nav--next { right: 24px; }
+}
+
+/* ============================================
+   SECTION P: prefers-reduced-motion
+   ============================================ */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html { scroll-behavior: auto; }
+  .petal-container, .floating-hearts, .ambient-particles,
+  .video-sparkles, .scroll-indicator { display: none; }
+  .hero__title, .hero__subtitle,
+  .timeline-entry, .letter-signature { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- Ambient particles -->
+<div class="ambient-particles" aria-hidden="true">
+  <div class="ambient-particle ambient-particle--1"></div>
+  <div class="ambient-particle ambient-particle--2"></div>
+  <div class="ambient-particle ambient-particle--3"></div>
+  <div class="ambient-particle ambient-particle--4"></div>
+  <div class="ambient-particle ambient-particle--5"></div>
+  <div class="ambient-particle ambient-particle--6"></div>
+  <div class="ambient-particle ambient-particle--7"></div>
+  <div class="ambient-particle ambient-particle--8"></div>
+  <div class="ambient-particle ambient-particle--9"></div>
+  <div class="ambient-particle ambient-particle--10"></div>
+</div>
+
+<!-- ============================================
+     SECTION 1: Hero
+     ============================================ -->
+<header class="hero">
+  <div class="petal-container" aria-hidden="true">
+    <div class="petal petal--1"></div>
+    <div class="petal petal--2"></div>
+    <div class="petal petal--3"></div>
+    <div class="petal petal--4"></div>
+    <div class="petal petal--5"></div>
+    <div class="petal petal--6"></div>
+    <div class="petal petal--7"></div>
+    <div class="petal petal--8"></div>
+    <div class="petal petal--9"></div>
+    <div class="petal petal--10"></div>
+    <div class="petal petal--11"></div>
+    <div class="petal petal--12"></div>
+    <div class="petal petal--13"></div>
+    <div class="petal petal--14"></div>
+    <div class="petal petal--15"></div>
+  </div>
+  <div class="floating-hearts" aria-hidden="true">
+    <div class="floating-heart floating-heart--1"></div>
+    <div class="floating-heart floating-heart--2"></div>
+    <div class="floating-heart floating-heart--3"></div>
+    <div class="floating-heart floating-heart--4"></div>
+    <div class="floating-heart floating-heart--5"></div>
+    <div class="floating-heart floating-heart--6"></div>
+    <div class="floating-heart floating-heart--7"></div>
+    <div class="floating-heart floating-heart--8"></div>
+    <div class="floating-heart floating-heart--9"></div>
+    <div class="floating-heart floating-heart--10"></div>
+  </div>
+  <div class="hero__content">
+    <h1 class="hero__title">
+      妈妈<span class="hero__title-line2">母亲节快乐</span>
+    </h1>
+    <p class="hero__subtitle">2026年5月10日 · 来自子恒</p>
+  </div>
+  <div class="scroll-indicator" aria-hidden="true">
+    <span>向下滚动</span>
+    <div class="scroll-indicator__arrow"></div>
+  </div>
+</header>
+
+<main>
+  <!-- ============================================
+       SECTION 2: Love Letter
+       ============================================ -->
+  <section class="section" id="love-letter" aria-labelledby="letter-title">
+    <div class="section-divider"><svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,30 C200,0 400,60 600,30 C800,0 1000,60 1200,30 L1200,60 L0,60 Z" fill="#fce4ec"/></svg></div>
+    <span class="deco-scatter deco-scatter--1">💮</span>
+    <span class="deco-scatter deco-scatter--2">🌷</span>
+    <h2 class="section__title" id="letter-title">一封给你的信</h2>
+    <p class="section__subtitle">有些话，想慢慢说给你听</p>
+    <div class="container letter-wrapper">
+      <article class="letter-card">
+        <div class="letter-seal" aria-hidden="true">致妈妈</div>
+        <p class="letter-dear">亲爱的妈妈：</p>
+        <!-- ★ 如需修改信件内容，请在下方 JS 的 typewriterConfig.text 中编辑 ★ -->
+        <div class="letter-body" id="letter-text" aria-live="polite"></div>
+        <p class="letter-signature" id="letter-signature">
+          —— 永远爱你的，子恒
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 3: Photo Gallery
+       ============================================ -->
+  <section class="section section--rose" id="photo-gallery" aria-labelledby="gallery-title">
+    <span class="deco-scatter deco-scatter--1">🩷</span>
+    <span class="deco-scatter deco-scatter--3">✨</span>
+    <span class="deco-scatter deco-scatter--4">🌸</span>
+    <h2 class="section__title" id="gallery-title">我们的美好时光</h2>
+    <p class="section__subtitle">每一张照片，都是珍贵的回忆</p>
+    <div class="gallery" id="gallery" role="list">
+      <!-- ★ 照片1：将 polaroid__placeholder 整个 div 替换为 <img src="你的照片1.jpg" alt="照片描述"> ★ -->
+      <div class="polaroid" role="listitem" data-photo-index="0">
+        <div class="polaroid__frame">
+          <div class="polaroid__placeholder">
+            <span class="polaroid__placeholder-icon">📷</span>
+            <span class="polaroid__placeholder-text">替换为照片</span>
+          </div>
+        </div>
+        <p class="polaroid__caption">美好的回忆 ①</p>
+      </div>
+      <!-- ★ 照片2 -->
+      <div class="polaroid" role="listitem" data-photo-index="1">
+        <div class="polaroid__frame">
+          <div class="polaroid__placeholder">
+            <span class="polaroid__placeholder-icon">📷</span>
+            <span class="polaroid__placeholder-text">替换为照片</span>
+          </div>
+        </div>
+        <p class="polaroid__caption">美好的回忆 ②</p>
+      </div>
+      <!-- ★ 照片3 -->
+      <div class="polaroid" role="listitem" data-photo-index="2">
+        <div class="polaroid__frame">
+          <div class="polaroid__placeholder">
+            <span class="polaroid__placeholder-icon">📷</span>
+            <span class="polaroid__placeholder-text">替换为照片</span>
+          </div>
+        </div>
+        <p class="polaroid__caption">美好的回忆 ③</p>
+      </div>
+      <!-- ★ 照片4 -->
+      <div class="polaroid" role="listitem" data-photo-index="3">
+        <div class="polaroid__frame">
+          <div class="polaroid__placeholder">
+            <span class="polaroid__placeholder-icon">📷</span>
+            <span class="polaroid__placeholder-text">替换为照片</span>
+          </div>
+        </div>
+        <p class="polaroid__caption">美好的回忆 ④</p>
+      </div>
+      <!-- ★ 照片5 -->
+      <div class="polaroid" role="listitem" data-photo-index="4">
+        <div class="polaroid__frame">
+          <div class="polaroid__placeholder">
+            <span class="polaroid__placeholder-icon">📷</span>
+            <span class="polaroid__placeholder-text">替换为照片</span>
+          </div>
+        </div>
+        <p class="polaroid__caption">美好的回忆 ⑤</p>
+      </div>
+      <!-- ★ 照片6 -->
+      <div class="polaroid" role="listitem" data-photo-index="5">
+        <div class="polaroid__frame">
+          <div class="polaroid__placeholder">
+            <span class="polaroid__placeholder-icon">📷</span>
+            <span class="polaroid__placeholder-text">替换为照片</span>
+          </div>
+        </div>
+        <p class="polaroid__caption">美好的回忆 ⑥</p>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox__close" id="lightbox-close" aria-label="关闭">✕</button>
+      <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="上一张">◂</button>
+      <img class="lightbox__img" id="lightbox-img" src="" alt="">
+      <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="下一张">▸</button>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 4: Video Message
+       ============================================ -->
+  <section class="section" id="video-message" aria-labelledby="video-title">
+    <div class="section-divider"><svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,30 C300,60 600,0 900,30 C1050,45 1150,30 1200,30 L1200,60 L0,60 Z" fill="#fef2f4"/></svg></div>
+    <span class="deco-scatter deco-scatter--2">🎀</span>
+    <span class="deco-scatter deco-scatter--4">💕</span>
+    <h2 class="section__title" id="video-title">我想对你说</h2>
+    <p class="section__subtitle">千言万语，都在这里</p>
+    <div class="container">
+      <div class="video-container">
+        <video src="5月10日.mp4" controls poster="" style="width:100%;height:100%;object-fit:cover;border-radius:8px;" preload="metadata"></video>
+        <div class="video-sparkles" aria-hidden="true">
+          <span class="video-sparkle video-sparkle--1"></span>
+          <span class="video-sparkle video-sparkle--2"></span>
+          <span class="video-sparkle video-sparkle--3"></span>
+          <span class="video-sparkle video-sparkle--4"></span>
+          <span class="video-sparkle video-sparkle--5"></span>
+          <span class="video-sparkle video-sparkle--6"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 5: Reasons I Love You (Flip Cards)
+       ============================================ -->
+  <section class="section section--rose" id="reasons" aria-labelledby="reasons-title">
+    <div class="section-divider"><svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,30 C200,0 400,60 600,30 C800,0 1000,60 1200,30 L1200,60 L0,60 Z" fill="#fef9f3"/></svg></div>
+    <span class="deco-scatter deco-scatter--1">🌺</span>
+    <span class="deco-scatter deco-scatter--3">💝</span>
+    <h2 class="section__title" id="reasons-title">我爱你的理由</h2>
+    <p class="section__subtitle">点击卡片，看看我想说的话</p>
+    <div class="container">
+      <div class="cards-grid" id="cards-grid">
+        <!-- ★ 可修改每个卡片的正面标题和背面内容 ★ -->
+        <!-- 卡片 1 -->
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__front">
+              <span class="flip-card__icon">🌸</span>
+              <span class="flip-card__number">01</span>
+              <span class="flip-card__reason">你的笑容</span>
+            </div>
+            <div class="flip-card__back">
+              <p class="flip-card__detail">每次看到你笑，我就觉得整个世界都亮了。你的笑容是我最大的动力。</p>
+            </div>
+          </div>
+        </div>
+        <!-- 卡片 2 -->
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__front">
+              <span class="flip-card__icon">🍳</span>
+              <span class="flip-card__number">02</span>
+              <span class="flip-card__reason">你的饭菜</span>
+            </div>
+            <div class="flip-card__back">
+              <p class="flip-card__detail">无论走到哪里，最想念的永远是你做的饭。那是家的味道，是爱的味道。</p>
+            </div>
+          </div>
+        </div>
+        <!-- 卡片 3 -->
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__front">
+              <span class="flip-card__icon">💪</span>
+              <span class="flip-card__number">03</span>
+              <span class="flip-card__reason">你的坚强</span>
+            </div>
+            <div class="flip-card__back">
+              <p class="flip-card__detail">你教会我什么是坚持，什么是不放弃。你是我人生的第一个英雄。</p>
+            </div>
+          </div>
+        </div>
+        <!-- 卡片 4 -->
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__front">
+              <span class="flip-card__icon">🤗</span>
+              <span class="flip-card__number">04</span>
+              <span class="flip-card__reason">你的拥抱</span>
+            </div>
+            <div class="flip-card__back">
+              <p class="flip-card__detail">你的怀抱是世界上最温暖的地方。无论受了多大委屈，你的拥抱都能治愈一切。</p>
+            </div>
+          </div>
+        </div>
+        <!-- 卡片 5 -->
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__front">
+              <span class="flip-card__icon">📖</span>
+              <span class="flip-card__number">05</span>
+              <span class="flip-card__reason">你的智慧</span>
+            </div>
+            <div class="flip-card__back">
+              <p class="flip-card__detail">你总能用最简单的话，讲出最深刻的道理。你的每一句叮嘱，我都记在心里。</p>
+            </div>
+          </div>
+        </div>
+        <!-- 卡片 6 -->
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__front">
+              <span class="flip-card__icon">💖</span>
+              <span class="flip-card__number">06</span>
+              <span class="flip-card__reason">无私的爱</span>
+            </div>
+            <div class="flip-card__back">
+              <p class="flip-card__detail">你把最好的都给了我，从不求回报。这份无私的爱，是我一生最珍贵的礼物。</p>
+            </div>
+          </div>
+        </div>
+        <!-- 卡片 7 -->
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__front">
+              <span class="flip-card__icon">🌟</span>
+              <span class="flip-card__number">07</span>
+              <span class="flip-card__reason">你的鼓励</span>
+            </div>
+            <div class="flip-card__back">
+              <p class="flip-card__detail">每次我想放弃的时候，都是你在背后支持我。因为你，我变成了更好的自己。</p>
+            </div>
+          </div>
+        </div>
+        <!-- 卡片 8 -->
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__front">
+              <span class="flip-card__icon">🏠</span>
+              <span class="flip-card__number">08</span>
+              <span class="flip-card__reason">你就是家</span>
+            </div>
+            <div class="flip-card__back">
+              <p class="flip-card__detail">有你在的地方就是家。妈妈，谢谢你给了我一个如此温暖的家。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 6: Memory Timeline
+       ============================================ -->
+  <section class="section" id="timeline-section" aria-labelledby="timeline-title">
+    <div class="section-divider section-divider--flip"><svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,30 C300,60 600,0 900,30 C1050,45 1150,30 1200,30 L1200,60 L0,60 Z" fill="#fef2f4"/></svg></div>
+    <span class="deco-scatter deco-scatter--2">🌼</span>
+    <span class="deco-scatter deco-scatter--3">💫</span>
+    <h2 class="section__title" id="timeline-title">我们的故事</h2>
+    <p class="section__subtitle">时间在变，爱从未改变</p>
+    <div class="container">
+      <div class="timeline" id="timeline">
+        <!-- ★ 可修改每个时间节点的年份和描述 ★ -->
+        <div class="timeline-entry">
+          <div class="timeline-entry__dot"></div>
+          <p class="timeline-entry__year">我出生的那天</p>
+          <p class="timeline-entry__text">那一天，你成为了我的妈妈。从此，你的世界多了一个我，我的世界有了一个你。</p>
+        </div>
+        <div class="timeline-entry">
+          <div class="timeline-entry__dot"></div>
+          <p class="timeline-entry__year">童年时光</p>
+          <p class="timeline-entry__text">你牵着我的手，教我走路、说话、认字。每一个成长的瞬间，都有你的陪伴。</p>
+        </div>
+        <div class="timeline-entry">
+          <div class="timeline-entry__dot"></div>
+          <p class="timeline-entry__year">学生时代</p>
+          <p class="timeline-entry__text">考试考砸了不敢回家，你找到我说："分数不重要，妈妈只想知道你今天开不开心。"那一刻我才明白，无条件的爱是什么样子。</p>
+        </div>
+        <div class="timeline-entry">
+          <div class="timeline-entry__dot"></div>
+          <p class="timeline-entry__year">离家求学</p>
+          <p class="timeline-entry__text">每次出门前，你总有叮嘱不完的话："注意安全""按时吃饭""天冷加衣服"。曾经觉得唠叨，后来才懂，那是你用最朴素的方式说"我爱你"。</p>
+        </div>
+        <div class="timeline-entry">
+          <div class="timeline-entry__dot"></div>
+          <p class="timeline-entry__year">长大成人</p>
+          <p class="timeline-entry__text">如今我长大了，也懂了你的不容易。你的白发，是为我操心的痕迹。</p>
+        </div>
+        <div class="timeline-entry">
+          <div class="timeline-entry__dot"></div>
+          <p class="timeline-entry__year">今天 · 母亲节</p>
+          <p class="timeline-entry__text">我想用这个小小的网页告诉你：妈妈，谢谢你。做你的孩子，是我最大的幸运。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 7: Closing
+       ============================================ -->
+  <section class="closing" aria-labelledby="closing-title">
+    <h2 class="closing__title" id="closing-title">永远爱你的，子恒</h2>
+    <div class="closing__heart" id="closing-heart" aria-label="点击爱心">
+      <div class="closing__heart-core"></div>
+    </div>
+    <p class="closing__heart-hint">点击爱心，让爱溢出来 💕</p>
+    <footer class="closing__footer">
+      <p>2026年5月10日 · 母亲节</p>
+      <p>子恒为最爱的妈妈制作</p>
+    </footer>
+  </section>
+</main>
+
+<!-- Music Toggle Button -->
+<button class="music-toggle" id="music-toggle" aria-label="播放音乐" title="播放音乐">
+  🎵
+</button>
+
+<!-- ★ 替换为你的音乐文件：
+     将下方 src 替换为你的音频文件路径，或转为 base64:
+     <audio id="bg-music" src="你的音乐.mp3" loop preload="auto"></audio>
+     或者用 base64: <audio id="bg-music" src="data:audio/mp3;base64,..." loop preload="auto"></audio> ★ -->
+<audio id="bg-music" src="#" loop preload="auto" style="display:none;"></audio>
+
+<script>
+/* ============================================
+   SECTION Q: Configuration
+   ============================================ */
+/* ★★★ 打字机信件内容 —— 在这里修改你想对妈妈说的话 ★★★ */
+const typewriterConfig = {
+  text: `今天是母亲节，我想用这种方式跟你说一些平时不好意思说出口的话。
+
+从小到大，你一直是我最坚强的后盾。你为我付出了太多太多，而我能回报的却太少太少。
+
+母爱就像一个圆，没有起点，也没有终点。愿时光对我的妈妈温柔以待，愿岁月让我的妈妈笑靥如花。美有很多种，妈妈就是其中一种。
+
+妈妈，谢谢你教会我善良、坚强和勇敢。你的爱，是我一生最宝贵的财富。
+
+今天是母亲节，我只想对你说：妈妈，你辛苦了。愿你每天都开开心心，健健康康，永远美丽。
+
+我会努力成为让你骄傲的人。`,
+  speed: 60,         // 每个字的显示速度（毫秒）
+  startDelay: 400    // 进入视野后的延迟（毫秒）
+};
+
+/* ============================================
+   SECTION R: Intersection Observer
+   ============================================ */
+const observerOptions = { threshold: 0.15, rootMargin: '0px 0px -40px 0px' };
+
+function createObserver(callback, options = {}) {
+  const opts = { ...observerOptions, ...options };
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        callback(entry.target);
+        if (!opts.repeat) observer.unobserve(entry.target);
+      }
+    });
+  }, opts);
+  return observer;
+}
+
+/* ============================================
+   SECTION S: Typewriter Effect
+   ============================================ */
+(function initTypewriter() {
+  const letterText = document.getElementById('letter-text');
+  const letterSignature = document.getElementById('letter-signature');
+  let hasStarted = false;
+  let hasFinished = false;
+
+  function startTypewriter() {
+    if (hasStarted) return;
+    hasStarted = true;
+
+    setTimeout(() => {
+      const text = typewriterConfig.text;
+      let index = 0;
+
+      // Create initial cursor
+      const cursor = document.createElement('span');
+      cursor.className = 'cursor blink';
+      letterText.appendChild(cursor);
+
+      const interval = setInterval(() => {
+        if (index < text.length) {
+          // Insert character before cursor
+          const char = text[index];
+          cursor.insertAdjacentText('beforebegin', char);
+          index++;
+        } else {
+          clearInterval(interval);
+          hasFinished = true;
+          // Keep cursor visible but stop blinking after 3s
+          setTimeout(() => {
+            cursor.classList.remove('blink');
+            letterSignature.classList.add('visible');
+          }, 3000);
+        }
+      }, typewriterConfig.speed);
+    }, typewriterConfig.startDelay);
+  }
+
+  const observer = createObserver(startTypewriter);
+  observer.observe(document.getElementById('love-letter'));
+})();
+
+/* ============================================
+   SECTION T: Photo Lightbox
+   ============================================ */
+(function initLightbox() {
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const closeBtn = document.getElementById('lightbox-close');
+  const prevBtn = document.getElementById('lightbox-prev');
+  const nextBtn = document.getElementById('lightbox-next');
+  const polaroids = document.querySelectorAll('.polaroid');
+  let currentIndex = 0;
+
+  function getPhotoSrc(polaroid) {
+    const img = polaroid.querySelector('img');
+    if (img) return { src: img.src, alt: img.alt };
+    // Placeholder — show the placeholder visual
+    return { src: '', alt: '照片占位区域', placeholder: true };
+  }
+
+  function openLightbox(index) {
+    currentIndex = index;
+    const photo = getPhotoSrc(polaroids[index]);
+    if (photo.src) {
+      lightboxImg.src = photo.src;
+      lightboxImg.alt = photo.alt;
+      lightboxImg.style.display = '';
+    } else {
+      // No real image — keep img hidden or show a placeholder message
+      lightboxImg.src = '';
+      lightboxImg.alt = '请替换为真实照片';
+      lightboxImg.style.display = '';
+    }
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  function navigate(direction) {
+    let newIndex = currentIndex + direction;
+    if (newIndex < 0) newIndex = polaroids.length - 1;
+    if (newIndex >= polaroids.length) newIndex = 0;
+    openLightbox(newIndex);
+  }
+
+  polaroids.forEach((p, i) => {
+    p.addEventListener('click', () => openLightbox(i));
+  });
+
+  closeBtn.addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+  prevBtn.addEventListener('click', (e) => { e.stopPropagation(); navigate(-1); });
+  nextBtn.addEventListener('click', (e) => { e.stopPropagation(); navigate(1); });
+
+  // Keyboard nav
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') navigate(-1);
+    if (e.key === 'ArrowRight') navigate(1);
+  });
+
+  // Touch swipe on lightbox
+  let touchStartX = 0;
+  lightbox.addEventListener('touchstart', (e) => {
+    touchStartX = e.touches[0].clientX;
+  });
+  lightbox.addEventListener('touchend', (e) => {
+    const diff = touchStartX - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 50) {
+      navigate(diff > 0 ? 1 : -1);
+    }
+  });
+})();
+
+/* ============================================
+   SECTION U: Flip Card Toggle
+   ============================================ */
+(function initFlipCards() {
+  const cards = document.querySelectorAll('.flip-card');
+  let currentlyFlipped = null;
+
+  cards.forEach(card => {
+    card.addEventListener('click', () => {
+      if (currentlyFlipped && currentlyFlipped !== card) {
+        currentlyFlipped.classList.remove('flipped');
+      }
+      card.classList.toggle('flipped');
+      currentlyFlipped = card.classList.contains('flipped') ? card : null;
+    });
+  });
+})();
+
+/* ============================================
+   SECTION V: Timeline Scroll Reveal
+   ============================================ */
+(function initTimeline() {
+  const entries = document.querySelectorAll('.timeline-entry');
+  const timeline = document.getElementById('timeline');
+
+  const observer = createObserver((entry) => {
+    entry.classList.add('visible');
+    updateTimelineProgress();
+  }, { threshold: 0.2, repeat: false });
+
+  entries.forEach(entry => observer.observe(entry));
+
+  function updateTimelineProgress() {
+    const visible = document.querySelectorAll('.timeline-entry.visible').length;
+    const total = entries.length;
+    const progress = (visible / total) * 100;
+    timeline.style.setProperty('--timeline-progress', progress + '%');
+  }
+})();
+
+/* ============================================
+   SECTION W: Interactive Heart Burst
+   ============================================ */
+(function initHeartBurst() {
+  const heart = document.getElementById('closing-heart');
+  let activeHearts = 0;
+  const MAX_HEARTS = 30;
+  let lastBurst = 0;
+
+  heart.addEventListener('click', () => {
+    const now = Date.now();
+    if (now - lastBurst < 350) return; // rate limit
+    lastBurst = now;
+
+    const count = Math.min(10, MAX_HEARTS - activeHearts);
+    for (let i = 0; i < count; i++) {
+      createBurstHeart();
+    }
+  });
+
+  function createBurstHeart() {
+    activeHearts++;
+    const el = document.createElement('div');
+    el.style.cssText = `
+      position: fixed;
+      left: 50%;
+      top: 50%;
+      width: 16px;
+      height: 16px;
+      background: var(--color-heart);
+      transform: translate(-50%, -50%) rotate(45deg);
+      border-radius: 2px;
+      pointer-events: none;
+      z-index: 100;
+      --bx: ${(Math.random() - 0.5) * 300}px;
+      --by: ${-Math.random() * 250 - 50}px;
+      animation: heartBurstOut 1.5s ease-out forwards;
+    `;
+
+    // Create heart shape with pseudo elements
+    const style = document.createElement('style');
+    const className = 'burst-heart-' + Date.now() + '-' + Math.random().toString(36).slice(2);
+    el.classList.add(className);
+    style.textContent = `
+      .${className}::before,
+      .${className}::after {
+        content: '';
+        position: absolute;
+        background: var(--color-heart);
+        border-radius: 50%;
+      }
+      .${className}::before { width: 100%; height: 100%; top: -50%; left: 0; }
+      .${className}::after  { width: 100%; height: 100%; top: 0; left: -50%; }
+    `;
+    document.head.appendChild(style);
+
+    el.addEventListener('animationend', () => {
+      el.remove();
+      style.remove();
+      activeHearts--;
+    });
+
+    document.body.appendChild(el);
+  }
+})();
+
+/* ============================================
+   SECTION X: Music Toggle
+   ============================================ */
+(function initMusic() {
+  const toggle = document.getElementById('music-toggle');
+  const audio = document.getElementById('bg-music');
+
+  // Check if user has provided a real audio source
+  const hasMusic = audio.src && audio.src !== '#' && !audio.src.endsWith('#');
+
+  if (!hasMusic) {
+    // No music configured — show hint on click
+    toggle.addEventListener('click', () => {
+      toggle.style.animation = 'none';
+      toggle.textContent = toggle.textContent === '🎵' ? '🎵❓' : '🎵';
+      setTimeout(() => { toggle.textContent = '🎵'; }, 1500);
+    });
+    return;
+  }
+
+  let isPlaying = false;
+  toggle.addEventListener('click', () => {
+    if (isPlaying) {
+      audio.pause();
+      toggle.classList.remove('playing');
+      toggle.setAttribute('aria-label', '播放音乐');
+    } else {
+      audio.play().catch(() => {
+        // Autoplay blocked — that's ok, user will try again
+      });
+      toggle.classList.add('playing');
+      toggle.setAttribute('aria-label', '暂停音乐');
+    }
+    isPlaying = !isPlaying;
+  });
+
+  audio.addEventListener('play', () => {
+    isPlaying = true;
+    toggle.classList.add('playing');
+  });
+  audio.addEventListener('pause', () => {
+    isPlaying = false;
+    toggle.classList.remove('playing');
+  });
+})();
+
+/* ============================================
+   SECTION Y: Hero full-height fix
+   ============================================ */
+(function fixHeroHeight() {
+  function setHeroHeight() {
+    const hero = document.querySelector('.hero');
+    if (hero) {
+      hero.style.height = window.innerHeight + 'px';
+    }
+  }
+  setHeroHeight();
+  window.addEventListener('resize', setHeroHeight);
+})();
+
+/* ============================================
+   SECTION Z: Initialization
+   ============================================ */
+document.addEventListener('DOMContentLoaded', () => {
+  console.log('🌸 妈妈，母亲节快乐！—— 来自子恒');
+  console.log('💡 提示：');
+  console.log('  1. 搜索 "★" 可以找到所有需要替换的照片/视频/音乐位置');
+  console.log('  2. 搜索 "typewriterConfig" 可以找到打字机信件内容配置');
+  console.log('  3. 所有照片占位区域都可以直接替换为 <img> 标签');
+});
+</script>
+
+<!--
+  ============================================
+  用户自定义指南 / Customization Guide
+  ============================================
+
+  快速替换指南（在文件中搜索 ★ 星号标记）：
+
+  1. 【照片替换】
+     搜索 "替换为照片"
+     将 <div class="polaroid__placeholder">...</div>
+     替换为 <img src="你的照片.jpg" alt="照片描述">
+     共 6 个照片位置（data-photo-index="0" 到 "5"）
+
+  2. 【视频替换】
+     搜索 "替换为真实视频"
+     将 <div class="video-placeholder">...</div>
+     替换为 <video src="你的视频.mp4" controls poster="封面.jpg"></video>
+
+  3. 【音乐替换】
+     搜索 "替换为你的音乐文件"
+     修改 <audio> 标签的 src 属性
+
+  4. 【信件内容修改】
+     搜索 "typewriterConfig"
+     修改 text 属性中的文字内容
+
+  5. 【翻转卡片内容修改】
+     搜索 "卡片 1" ~ "卡片 8"
+     修改每个卡片正面的标题和背面的描述
+
+  6. 【时间线内容修改】
+     搜索 "我们的故事"
+     修改每个 timeline-entry 中的年份和描述
+
+  💡 提示：建议用浏览器打开此文件预览效果，修改后刷新即可看到变化。
+  ============================================
+-->
+</body>
+</html>
